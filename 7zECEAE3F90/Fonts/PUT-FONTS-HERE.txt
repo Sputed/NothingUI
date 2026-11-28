@@ -1,0 +1,6 @@
+Drop .ttf/.otf files here before running Install.ps1.
+
+Nothing's own fonts (Ndot / NType) are proprietary, so they're not bundled. Free lookalikes:
+ - Doto (dot-matrix, OFL)   https://fonts.google.com/specimen/Doto
+ - Space Mono               https://fonts.google.com/specimen/Space+Mono   (used by the widgets)
+ - Space Grotesk            https://fonts.google.com/specimen/Space+Grotesk
